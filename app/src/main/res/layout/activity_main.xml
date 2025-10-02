@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="55dp">
+
+    <!-- Título -->
+
+    <!-- Nome do Veículo -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:text="FuelSaver"
+        android:textColor="#FF6700"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <!-- Placa -->
+    <EditText
+        android:id="@+id/etVehicleName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="20dp"
+        android:background="#F6F1E9"
+        android:hint="Nome do Veículo"
+        android:padding="16dp"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/etLicensePlate"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="20dp"
+        android:background="#F6F1E9"
+        android:hint="Placa do Veículo"
+        android:padding="16dp"
+        android:textSize="16sp" />
+
+    <!-- Distância -->
+    <EditText
+        android:id="@+id/etDistance"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="20dp"
+        android:background="#F6F1E9"
+        android:hint="Distância (km)"
+        android:inputType="numberDecimal"
+        android:padding="16dp"
+        android:textSize="16sp" />
+
+    <!-- Consumo -->
+    <EditText
+        android:id="@+id/etFuelConsumption"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="20dp"
+        android:background="#F6F1E9"
+        android:hint="Consumo Médio (km/L)"
+        android:inputType="numberDecimal"
+        android:padding="16dp"
+        android:textSize="16sp" />
+
+    <!-- Preço -->
+    <EditText
+        android:id="@+id/etFuelPrice"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="40dp"
+        android:background="#F6F1E9"
+        android:hint="Preço por Litro (R$)"
+        android:inputType="numberDecimal"
+        android:padding="16dp"
+        android:textSize="16sp" />
+
+    <!-- Botão -->
+    <Button
+        android:id="@+id/btnCalculate"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="#FF9A00"
+        android:text="CALCULAR"
+        android:textColor="#4F200D"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
